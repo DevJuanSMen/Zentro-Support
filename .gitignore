@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+package-lock.json
+
+# Archivos de sesión de WhatsApp (¡CRÍTICO NO SUBIR!)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Entorno y Secretos
+.env
+.env.local
+
+# Bases de Datos locales (Opcional, si quieres subir una DB vacía comenta esto)
+# data/chats.json
+# data/messages.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# Sistema
+.DS_Store
+Thumbs.db

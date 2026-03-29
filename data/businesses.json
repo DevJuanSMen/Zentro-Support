@@ -1,0 +1,68 @@
+[
+  {
+    "id": "res-1",
+    "name": "Restaurante El Mirador",
+    "category": "Restaurantes",
+    "description": "Comida tradicional colombiana con la mejor vista de La Mesa, especialidad en carnes al carbón.",
+    "address": "Vía principal KM 2, La Mesa",
+    "phone": "3101234567",
+    "hours": "Lun-Dom 11:00 AM - 9:00 PM",
+    "lat": 4.6300,
+    "lng": -74.4600
+  },
+  {
+    "id": "res-2",
+    "name": "Café de la Plaza",
+    "category": "Restaurantes",
+    "description": "El mejor café de origen y repostería artesanal en la plaza principal.",
+    "address": "Parque Principal, La Mesa",
+    "phone": "3209876543",
+    "hours": "Mar-Dom 8:00 AM - 8:00 PM",
+    "lat": 4.6285,
+    "lng": -74.4621
+  },
+  {
+    "id": "hot-1",
+    "name": "EcoHotel La Cascada",
+    "category": "Hoteles",
+    "description": "Hospedaje ecológico, piscina, zonas verdes y conexión con la naturaleza.",
+    "address": "Vereda San Javier, La Mesa",
+    "phone": "3004567890",
+    "hours": "Recepción 24 horas",
+    "lat": 4.6402,
+    "lng": -74.4501
+  },
+  {
+    "id": "hot-2",
+    "name": "Hotel Céntrico Plaza",
+    "category": "Hoteles",
+    "description": "Comodidad en el centro del municipio, a un paso de todo el comercio.",
+    "address": "Calle 4 # 5-20, La Mesa",
+    "phone": "3112223344",
+    "hours": "Recepción 24 horas",
+    "lat": 4.6290,
+    "lng": -74.4615
+  },
+  {
+    "id": "exp-1",
+    "name": "Caminata Cerro Guacamayas",
+    "category": "Experiencias",
+    "description": "Ruta ecológica guiada de 3 horas, avistamiento de aves y mirador.",
+    "address": "Punto de encuentro: Parque Municipal",
+    "phone": "3156667788",
+    "hours": "Sáb y Dom 7:00 AM y 2:00 PM",
+    "lat": 4.6285,
+    "lng": -74.4621
+  },
+  {
+    "id": "ser-1",
+    "name": "Spa Relax La Mesa",
+    "category": "Servicios",
+    "description": "Masajes relajantes, limpieza facial y zonas húmedas.",
+    "address": "Cra 3 # 8-15, La Mesa",
+    "phone": "3145559900",
+    "hours": "Lun-Sáb 9:00 AM - 6:00 PM",
+    "lat": 4.6312,
+    "lng": -74.4605
+  }
+]

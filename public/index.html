@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zentro | Centro de Soporte</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- QRCode Lib (High Performance) -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Notificaciones Toasts -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Login Overlay -->
+    <div id="login-overlay" class="login-overlay">
+        <div class="login-box">
+            <div style="text-align: center; margin-bottom: 24px;">
+                <i data-lucide="leaf" style="width: 48px; height: 48px; color: var(--primary);"></i>
+                <h2 style="margin-top: 12px; color: var(--text-primary);">Zentro Admin</h2>
+            </div>
+            <p style="color: var(--text-muted); margin-bottom: 16px; text-align: center; font-size: 0.9rem;">Ingresa la contraseña para acceder al Centro de Soporte</p>
+            <input type="password" id="login-pwd" class="modern-input" placeholder="Contraseña..." />
+            <button class="btn btn-primary" style="width: 100%; margin-top: 16px;" onclick="doLogin()">Ingresar</button>
+            <p id="login-error" style="color: #ef4444; font-size: 0.85rem; text-align: center; margin-top: 8px; display: none;">Contraseña incorrecta</p>
+        </div>
+    </div>
+
+    <!-- Main Platform -->
+    <div id="main-app" class="app-container hidden">
+        
+        <!-- Sidebar Principal -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i data-lucide="leaf" class="logo-icon"></i> Zentro Support
+                </div>
+                <!-- Mini Dropdown para el Status y Auth -->
+                <div class="status-container">
+                    <div id="connection-status" class="status-badge disconnected">
+                        <span class="pulse-dot"></span> Desconectado
+                    </div>
+                    <button class="btn btn-icon hidden" id="btn-show-qr" onclick="document.getElementById('auth-panel').classList.remove('hidden')" style="width:32px; height:32px; background:#f1f5f9; color:var(--text-muted);" title="Ver QR">
+                        <i data-lucide="qrcode" style="width:16px; height:16px;"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel Flotante de Conexión (Auth) -->
+            <div id="auth-panel" class="auth-panel hidden">
+                <div class="auth-content relative">
+                    <button class="btn btn-icon btn-close-modal" onclick="document.getElementById('auth-panel').classList.add('hidden')">
+                        <i data-lucide="x"></i>
+                    </button>
+                    <div class="auth-header">
+                        <h4>Escanea para Conectar</h4>
+                        <p>Abre WhatsApp > Dispositivos vinculados</p>
+                    </div>
+                    <div id="qr-container" class="qr-container">
+                        <div class="loader">Generando QR...</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-nav">
+                <button class="nav-btn active" id="tab-chats">
+                    <i data-lucide="message-circle"></i> Conversaciones
+                </button>
+                <button class="nav-btn" id="tab-settings">
+                    <i data-lucide="bot"></i> Cerebro de IA
+                </button>
+            </div>
+
+            <!-- Lista de Chats (Contenido Dinámico) -->
+            <div id="chats-list" class="scroller fade-in">
+                <!-- Data de JS -->
+            </div>
+            
+            <!-- Configuraciones (Contenido Dinámico) -->
+            <div id="settings-panel" class="scroller fade-in hidden" style="padding: 24px;">
+                <div class="settings-card">
+                    <div class="settings-card-header">
+                        <h3><i data-lucide="power"></i> Autopiloto Global</h3>
+                        <label class="switch">
+                            <input type="checkbox" id="global-bot-toggle">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <p class="settings-helper">Activa o desactiva las respuestas automáticas para todos los números, excepto si están en modo humano.</p>
+                </div>
+
+                <div class="settings-card" style="margin-top: 24px;">
+                    <h3><i data-lucide="cpu"></i> Comportamiento de la IA</h3>
+                    <p class="settings-helper" style="margin-bottom: 12px;">Define el objetivo, tono y conocimientos del asistente en un solo texto (Prompt).</p>
+                    <textarea id="ai-prompt-editor" class="modern-textarea" placeholder="Escribe aquí las reglas de comportamiento..."></textarea>
+                    <button class="btn btn-primary" onclick="savePrompt()" style="margin-top: 12px; width: 100%;">
+                        <i data-lucide="save"></i> Guardar Cambios
+                    </button>
+                </div>
+
+                <div class="settings-card danger-zone" style="margin-top: 24px;">
+                    <h3><i data-lucide="alert-triangle"></i> Peligro</h3>
+                    <button class="btn btn-outline-danger" onclick="logoutWhatsapp()" style="width: 100%; margin-top: 12px;">
+                        <i data-lucide="log-out"></i> Cerrar Sesión de WhatsApp
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Área Central de Mensajería -->
+        <main class="chat-area">
+            <div class="empty-state fade-in" id="chat-empty-state">
+                <div class="empty-icon-wrapper">
+                    <i data-lucide="messages-square"></i>
+                </div>
+                <h2>Conectando Zentro</h2>
+                <p>Selecciona una conversación a la izquierda para interactuar con tus usuarios o toma el control sobre el bot automático.</p>
+            </div>
+
+            <div class="chat-view fade-in hidden" id="chat-view">
+                <header class="chat-header">
+                    <div class="chat-contact-info">
+                        <div class="avatar">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <div>
+                            <h3 id="active-chat-name" class="contact-name">Nombre</h3>
+                            <p id="active-chat-phone" class="contact-number">+57 000 000 0000</p>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-controls">
+                        <div class="toggle-mode-wrapper">
+                            <span class="mode-text bot" id="mode-text-bot">IA Automática</span>
+                            <label class="switch">
+                                <input type="checkbox" id="chat-mode-toggle" onchange="toggleChatMode()">
+                                <span class="slider round"></span>
+                            </label>
+                            <span class="mode-text human" id="mode-text-human">Asesor (Tú)</span>
+                        </div>
+                        <button class="btn btn-icon btn-close-chat" onclick="closeChat()" title="Cerrar Chat">
+                            <i data-lucide="log-out"></i>
+                        </button>
+                    </div>
+                </header>
+
+                <div class="chat-messages scroller" id="messages-container">
+                    <!-- Data de JS -->
+                </div>
+
+                <footer class="chat-footer">
+                    <div id="human-mode-warning" class="human-banner hidden">
+                        <i data-lucide="user-check"></i> Estás en control de este chat. El bot está silenciado para este usuario.
+                    </div>
+                    <div class="input-wrapper">
+                        <textarea id="message-input" class="chat-input" placeholder="Toma el control y escribe un mensaje..." disabled></textarea>
+                        <button class="btn btn-icon btn-primary" id="btn-send" onclick="sendManualMessage()" disabled>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </div>
+                </footer>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

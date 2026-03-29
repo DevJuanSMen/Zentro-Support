@@ -1,0 +1,464 @@
+[
+  {
+    "id": "1774732109551",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:08:29.551Z"
+  },
+  {
+    "id": "1774732116086",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "hola",
+    "timestamp": "2026-03-28T21:08:36.086Z"
+  },
+  {
+    "id": "1774732118947",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-28T21:08:38.947Z"
+  },
+  {
+    "id": "1774732120060",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-28T21:08:40.060Z"
+  },
+  {
+    "id": "1774732127574",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:08:47.574Z"
+  },
+  {
+    "id": "1774732128733",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola Juan Mendoza! 👋\n\nBienvenido a *Zentro* 🌿\nTu guía para conectar con lo mejor de La Mesa.\n\nPor favor, responde con el número de la opción que deseas:\n\n1️⃣ Explorar negocios y servicios\n2️⃣ Registrar mi negocio\n3️⃣ ¿Qué es Zentro?",
+    "timestamp": "2026-03-28T21:08:48.733Z"
+  },
+  {
+    "id": "1774732173273",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "1",
+    "timestamp": "2026-03-28T21:09:33.273Z"
+  },
+  {
+    "id": "1774732174245",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "📋 *Categorías disponibles:*\n\n1. Restaurantes\n2. Hoteles\n3. Experiencias\n4. Servicios\n\n_Escribe el número de la categoría, o escribe \"volver\"_",
+    "timestamp": "2026-03-28T21:09:34.245Z"
+  },
+  {
+    "id": "1774732179557",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Volver",
+    "timestamp": "2026-03-28T21:09:39.557Z"
+  },
+  {
+    "id": "1774732180418",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🔙 Menú principal.\n\nBienvenido a *Zentro* 🌿\nTu guía para conectar con lo mejor de La Mesa.\n\nPor favor, responde con el número de la opción que deseas:\n\n1️⃣ Explorar negocios y servicios\n2️⃣ Registrar mi negocio\n3️⃣ ¿Qué es Zentro?",
+    "timestamp": "2026-03-28T21:09:40.418Z"
+  },
+  {
+    "id": "1774732187286",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Quiero hablar con un asesor",
+    "timestamp": "2026-03-28T21:09:47.286Z"
+  },
+  {
+    "id": "1774732189247",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.\n\n_(Escribe *1* para volver al menú de opciones)_",
+    "timestamp": "2026-03-28T21:09:49.247Z"
+  },
+  {
+    "id": "1774732566001",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:16:06.001Z"
+  },
+  {
+    "id": "1774732576229",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-28T21:16:16.229Z"
+  },
+  {
+    "id": "1774732577245",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-28T21:16:17.245Z"
+  },
+  {
+    "id": "1774732580515",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:16:20.515Z"
+  },
+  {
+    "id": "1774732582424",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.",
+    "timestamp": "2026-03-28T21:16:22.424Z"
+  },
+  {
+    "id": "1774732753511",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-28T21:19:13.511Z"
+  },
+  {
+    "id": "1774732754561",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-28T21:19:14.561Z"
+  },
+  {
+    "id": "1774732756287",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:19:16.287Z"
+  },
+  {
+    "id": "1774732758046",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.",
+    "timestamp": "2026-03-28T21:19:18.046Z"
+  },
+  {
+    "id": "1774732887075",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-28T21:21:27.075Z"
+  },
+  {
+    "id": "1774732888142",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-28T21:21:28.142Z"
+  },
+  {
+    "id": "1774732890885",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:21:30.885Z"
+  },
+  {
+    "id": "1774732892452",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.",
+    "timestamp": "2026-03-28T21:21:32.453Z"
+  },
+  {
+    "id": "1774733129634",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-28T21:25:29.634Z"
+  },
+  {
+    "id": "1774733130674",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-28T21:25:30.674Z"
+  },
+  {
+    "id": "1774733134218",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:25:34.218Z"
+  },
+  {
+    "id": "1774733136188",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.",
+    "timestamp": "2026-03-28T21:25:36.189Z"
+  },
+  {
+    "id": "1774733315308",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-28T21:28:35.308Z"
+  },
+  {
+    "id": "1774733316339",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-28T21:28:36.339Z"
+  },
+  {
+    "id": "1774733318674",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:28:38.674Z"
+  },
+  {
+    "id": "1774733320040",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.",
+    "timestamp": "2026-03-28T21:28:40.040Z"
+  },
+  {
+    "id": "1774733384054",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-28T21:29:44.054Z"
+  },
+  {
+    "id": "1774733385129",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-28T21:29:45.129Z"
+  },
+  {
+    "id": "1774733388084",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-28T21:29:48.084Z"
+  },
+  {
+    "id": "1774733391854",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! Soy tu asistente virtual de Zentro. Estoy aquí para ayudarte con cualquier pregunta sobre cómo usar nuestra aplicación.\n\nZentro es tu guía digital para explorar negocios y experiencias en La Mesa, Cundinamarca.\n\n¿Cómo puedo ayudarte hoy con la app de Zentro?",
+    "timestamp": "2026-03-28T21:29:51.854Z"
+  },
+  {
+    "id": "1774733407801",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Cómo puedo registrarme?",
+    "timestamp": "2026-03-28T21:30:07.801Z"
+  },
+  {
+    "id": "1774733419369",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! ¿Te refieres a registrar un negocio en Zentro?\n\nSi quieres registrar tu negocio para que aparezca en nuestra guía digital, puedes usar la opción 2 de nuestro menú principal de WhatsApp.\n\nSi te refieres a otro tipo de registro, por favor, escribe \"Quiero hablar con un humano\" y con gusto te pondré en contacto con un asesor.",
+    "timestamp": "2026-03-28T21:30:19.369Z"
+  },
+  {
+    "id": "1774733443208",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Quiero hablar con un asesor",
+    "timestamp": "2026-03-28T21:30:43.208Z"
+  },
+  {
+    "id": "1774733445848",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! Entiendo. Para poder pasarte con un asesor que te ayude directamente, por favor, permítenos un momento mientras conectamos tu solicitud con la persona adecuada.\n\nGracias por tu paciencia.",
+    "timestamp": "2026-03-28T21:30:45.848Z"
+  },
+  {
+    "id": "1774733462539",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Gracias",
+    "timestamp": "2026-03-28T21:31:02.539Z"
+  },
+  {
+    "id": "1774733465469",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "De nada. Si tienes alguna pregunta sobre cómo usar la aplicación de Zentro o necesitas ayuda con alguna de sus funciones, no dudes en preguntar. ¡Estoy aquí para ayudarte!",
+    "timestamp": "2026-03-28T21:31:05.469Z"
+  },
+  {
+    "id": "1774733474895",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🤖 El asistente virtual ha sido reanudado. ¿En qué más te puedo ayudar?",
+    "timestamp": "2026-03-28T21:31:14.895Z"
+  },
+  {
+    "id": "1774812522353",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "hola",
+    "timestamp": "2026-03-29T19:28:42.353Z"
+  },
+  {
+    "id": "1774812535310",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "activar modo pruebas",
+    "timestamp": "2026-03-29T19:28:55.310Z"
+  },
+  {
+    "id": "1774812536401",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-29T19:28:56.402Z"
+  },
+  {
+    "id": "1774812538605",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "hola",
+    "timestamp": "2026-03-29T19:28:58.605Z"
+  },
+  {
+    "id": "1774812542106",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! Soy tu asistente de Zentro. Zentro es tu guía digital para La Mesa, Cundinamarca.\n\nEstoy aquí para ayudarte con cualquier pregunta sobre cómo usar nuestra aplicación. ¿Cómo puedo asistirte hoy?",
+    "timestamp": "2026-03-29T19:29:02.106Z"
+  },
+  {
+    "id": "1774812570565",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "que puedo hacer en la aplicacion?",
+    "timestamp": "2026-03-29T19:29:30.565Z"
+  },
+  {
+    "id": "1774812574445",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! En la aplicación de Zentro puedes explorar y descubrir todo lo que La Mesa, Cundinamarca, tiene para ofrecer.\n\nEs tu guía digital para encontrar negocios, experiencias y lugares de interés. Solo tienes que descargar la app y navegar por las diferentes categorías como restaurantes, alojamiento, actividades y servicios para encontrar lo que buscas.",
+    "timestamp": "2026-03-29T19:29:34.445Z"
+  },
+  {
+    "id": "1774812600296",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "quiero hablar con un asesor",
+    "timestamp": "2026-03-29T19:30:00.296Z"
+  },
+  {
+    "id": "1774812603041",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! Entendido. Te estoy conectando con uno de nuestros asesores en este momento para que te puedan ayudar directamente.\n\nPor favor, espera un momento.",
+    "timestamp": "2026-03-29T19:30:03.041Z"
+  },
+  {
+    "id": "1774813362591",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🤖 El asistente virtual ha sido reanudado. ¿En qué más te puedo ayudar?",
+    "timestamp": "2026-03-29T19:42:42.591Z"
+  },
+  {
+    "id": "1774813731502",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🤖 El asistente virtual ha sido reanudado. ¿En qué más te puedo ayudar?",
+    "timestamp": "2026-03-29T19:48:51.502Z"
+  },
+  {
+    "id": "1774813771972",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "que puedes responder?",
+    "timestamp": "2026-03-29T19:49:31.972Z"
+  },
+  {
+    "id": "1774813781112",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "activar modo pruebas",
+    "timestamp": "2026-03-29T19:49:41.112Z"
+  },
+  {
+    "id": "1774813782148",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-29T19:49:42.148Z"
+  },
+  {
+    "id": "1774813787755",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "que puedes responder?",
+    "timestamp": "2026-03-29T19:49:47.755Z"
+  },
+  {
+    "id": "1774813791675",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! Soy tu asistente virtual de Zentro. 👋\n\nMi función principal es ayudarte con el **uso de la aplicación Zentro**. Zentro es una guía digital del municipio de La Mesa, Cundinamarca, que conecta a turistas y residentes con negocios y experiencias.\n\nPuedo responder preguntas sobre:\n*   **Qué es Zentro**\n*   **Cómo registrar un negocio**\n*   **Dónde encontrar negocios y experiencias en la app**\n*   **Resolver problemas técnicos básicos**\n\nSi necesitas recomendaciones de lugares, te invito a descargar y explorar nuestra app oficial, donde encontrarás las mejores opciones. ¡Estoy aquí para guiarte en tu experiencia con la app!",
+    "timestamp": "2026-03-29T19:49:51.675Z"
+  },
+  {
+    "id": "1774813822136",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "si te hago una pregunta matematica podrias ayudarme?",
+    "timestamp": "2026-03-29T19:50:22.136Z"
+  },
+  {
+    "id": "1774813825600",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Hola, soy tu asistente de Zentro. Mi función es darte soporte exclusivamente sobre cómo usar la aplicación Zentro.\n\nNo puedo ayudarte con preguntas de matemáticas, pero con gusto te asisto si tienes alguna duda sobre nuestra plataforma.\n\n¿Hay algo en lo que pueda ayudarte sobre Zentro?",
+    "timestamp": "2026-03-29T19:50:25.600Z"
+  },
+  {
+    "id": "1774813880645",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "que puedes responder?",
+    "timestamp": "2026-03-29T19:51:20.646Z"
+  },
+  {
+    "id": "1774813888206",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! Como tu maestro de matemáticas, puedo responder a una gran variedad de preguntas y ayudarte con muchos temas. Aquí te doy una idea de lo que puedo hacer:\n\n1.  **Explicación de Conceptos:**\n    *   Aritmética (sumas, restas, multiplicaciones, divisiones, fracciones, decimales, porcentajes).\n    *   Álgebra (ecuaciones, desigualdades, funciones, polinomios, sistemas de ecuaciones).\n    *   Geometría (formas, áreas, volúmenes, ángulos, teoremas como el de Pitágoras).\n    *   Trigonometría (seno, coseno, tangente, identidades).\n    *   Cálculo (límites, derivadas, integrales).\n    *   Estadística y Probabilidad (medias, medianas, modas, distribuciones, eventos).\n    *   Lógica matemática.\n    *   Conceptos de teoría de números.\n\n2.  **Resolución de Problemas:**\n    *   Ayudarte a entender y desarrollar paso a paso la solución de un problema matemático.\n    *   Explicar la lógica detrás de cada paso.\n    *   Verificar tus respuestas.\n\n3.  **Práctica y Ejercicios:**\n    *   Proponer problemas para que practiques.\n    *   Ayudarte a identificar dónde te equivocas y cómo corregirlo.\n\n4.  **Definiciones y Terminología:**\n    *   Explicar el significado de términos matemáticos complejos de una manera sencilla.\n\n5.  **Aplicaciones en la Vida Real:**\n    *   Mostrarte cómo las matemáticas se usan en el día a día, en la ciencia, la ingeniería, la economía, etc.\n\n6.  **Consejos y Estrategias de Estudio:**\n    *   Ofrecerte técnicas para mejorar tu habilidad para resolver problemas o para prepararte para exámenes.\n\n7.  **Historia de las Matemáticas:**\n    *   Compartir datos interesantes sobre el origen de los conceptos matemáticos y los grandes matemáticos.\n\n¡Así que no dudes en preguntar lo que necesites! Estoy aquí para ayudarte a comprender y disfrutar las matemáticas. ¿Tienes alguna pregunta en mente para empezar?",
+    "timestamp": "2026-03-29T19:51:28.206Z"
+  },
+  {
+    "id": "1774813988627",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "hola",
+    "timestamp": "2026-03-29T19:53:08.627Z"
+  },
+  {
+    "id": "1774814014287",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🤖 El asistente virtual ha sido reanudado. ¿En qué más te puedo ayudar?",
+    "timestamp": "2026-03-29T19:53:34.287Z"
+  }
+]
