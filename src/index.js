@@ -81,7 +81,7 @@ loadSettings();
 botController.setGlobalSettings(globalSettings);
 
 const port = process.env.PORT || 3000;
-const SESSION_PATH = process.env.WHATSAPP_SESSION_PATH || './.wwebjs_auth';
+const SESSION_PATH = './data'; // Centralizamos todo en data/ para usar un solo Volumen en Railway
 
 // WhatsApp Client Setup (Protegido usando las lecciones de la IPS)
 const client = new Client({

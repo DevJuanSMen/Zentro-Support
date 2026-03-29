@@ -24,9 +24,6 @@ COPY . .
 ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true \
     PUPPETEER_EXECUTABLE_PATH=/usr/bin/google-chrome-stable
 
-# Create volume for persistent sessions and data
-VOLUME [ "/usr/src/app/.wwebjs_auth", "/usr/src/app/data" ]
-
 # Expose port
 EXPOSE 3000
 
