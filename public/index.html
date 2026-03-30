@@ -36,16 +36,24 @@
         <!-- Sidebar Principal -->
         <aside class="sidebar">
             <div class="sidebar-header">
-                <div class="logo">
-                    <i data-lucide="leaf" class="logo-icon"></i> Zentro Support
+                <div class="header-top">
+                    <div class="logo">
+                        <i data-lucide="leaf" class="logo-icon"></i> Zentro Support
+                    </div>
+                    <div class="header-actions">
+                        <div id="notif-bell" class="notif-bell" onclick="clearNotifications()">
+                            <i data-lucide="bell"></i>
+                            <span id="notif-badge" class="notif-badge hidden">0</span>
+                        </div>
+                    </div>
                 </div>
                 <!-- Mini Dropdown para el Status y Auth -->
                 <div class="status-container">
                     <div id="connection-status" class="status-badge disconnected">
                         <span class="pulse-dot"></span> Desconectado
                     </div>
-                    <button class="btn btn-icon hidden" id="btn-show-qr" onclick="document.getElementById('auth-panel').classList.remove('hidden')" style="width:32px; height:32px; background:#f1f5f9; color:var(--text-muted);" title="Ver QR">
-                        <i data-lucide="qrcode" style="width:16px; height:16px;"></i>
+                    <button class="btn-qr-badge hidden" id="btn-show-qr" onclick="document.getElementById('auth-panel').classList.remove('hidden')">
+                        <i data-lucide="qrcode"></i> CONECTAR QR
                     </button>
                 </div>
             </div>

@@ -90,9 +90,43 @@ socket.on('log', (msg) => {
     }
 });
 
+// Notification state
+let pendingNotifications = 0;
+
 socket.on('advisor_request', (data) => {
+    // Increment notifications
+    pendingNotifications++;
+    updateBellUI();
+    
+    // Auto-switch to human mode IF it's the active chat
+    if (activeChatPhone === data.phone) {
+        currentChatMode = 'human';
+        updateChatModeUI();
+        loadMessages(activeChatPhone);
+    }
+    
+    loadChats(); // Refresh list to show badge/state
     showToast('📢 Asesor Requerido', `¡El usuario ${data.name} quiere hablar con un asesor!`, 'advisor', data.phone);
 });
+
+function updateBellUI() {
+    const bell = document.getElementById('notif-bell');
+    const badge = document.getElementById('notif-badge');
+    
+    if (pendingNotifications > 0) {
+        bell.classList.add('shaking');
+        badge.classList.remove('hidden');
+        badge.textContent = pendingNotifications;
+    } else {
+        bell.classList.remove('shaking');
+        badge.classList.add('hidden');
+    }
+}
+
+function clearNotifications() {
+    pendingNotifications = 0;
+    updateBellUI();
+}
 
 // --- Core API Helpers ---
 async function fetchAPI(endpoint, options = {}) {

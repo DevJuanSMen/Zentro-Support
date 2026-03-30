@@ -81,13 +81,10 @@ loadSettings();
 botController.setGlobalSettings(globalSettings);
 
 const port = process.env.PORT || 3000;
-const SESSION_PATH = './data'; // Centralizamos todo en data/ para usar un solo Volumen en Railway
-
 // WhatsApp Client Setup (Protegido usando las lecciones de la IPS)
 const client = new Client({
     authStrategy: new LocalAuth({
-        clientId: "zentro-session",
-        dataPath: SESSION_PATH
+        clientId: "zentro-session"
     }),
     puppeteer: {
         headless: true,

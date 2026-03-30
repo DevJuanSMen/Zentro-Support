@@ -460,5 +460,138 @@
     "sender": "bot",
     "text": "🤖 El asistente virtual ha sido reanudado. ¿En qué más te puedo ayudar?",
     "timestamp": "2026-03-29T19:53:34.287Z"
+  },
+  {
+    "id": "1774836401889",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-30T02:06:41.889Z"
+  },
+  {
+    "id": "1774836445354",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-30T02:07:25.354Z"
+  },
+  {
+    "id": "1774836478804",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🤖 El asistente virtual ha sido reanudado. ¿En qué más te puedo ayudar?",
+    "timestamp": "2026-03-30T02:07:58.804Z"
+  },
+  {
+    "id": "1774836494948",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-30T02:08:14.948Z"
+  },
+  {
+    "id": "1774836539772",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🤖 El asistente virtual ha sido reanudado. ¿En qué más te puedo ayudar?",
+    "timestamp": "2026-03-30T02:08:59.772Z"
+  },
+  {
+    "id": "1774837025666",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-30T02:17:05.666Z"
+  },
+  {
+    "id": "1774837472782",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-30T02:24:32.782Z"
+  },
+  {
+    "id": "1774837473815",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-30T02:24:33.815Z"
+  },
+  {
+    "id": "1774837477030",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-30T02:24:37.030Z"
+  },
+  {
+    "id": "1774837479056",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.",
+    "timestamp": "2026-03-30T02:24:39.056Z"
+  },
+  {
+    "id": "1774837527995",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "1",
+    "timestamp": "2026-03-30T02:25:27.995Z"
+  },
+  {
+    "id": "1774837543607",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Activar modo pruebas",
+    "timestamp": "2026-03-30T02:25:43.608Z"
+  },
+  {
+    "id": "1774837544615",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "🛠️ Modo de pruebas activado para tu número. Responderé aunque el bot esté apagado globalmente.",
+    "timestamp": "2026-03-30T02:25:44.615Z"
+  },
+  {
+    "id": "1774837546765",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-30T02:25:46.765Z"
+  },
+  {
+    "id": "1774837548548",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "Lo siento, tuve un problema procesando tu pregunta. Por favor, intenta usar las opciones numeradas del menú principal enviando 'Menu'.",
+    "timestamp": "2026-03-30T02:25:48.548Z"
+  },
+  {
+    "id": "1774837600742",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Hola",
+    "timestamp": "2026-03-30T02:26:40.742Z"
+  },
+  {
+    "id": "1774837604079",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "¡Hola! Soy tu asistente de Zentro. Estoy aquí para ayudarte con cualquier pregunta sobre cómo usar nuestra aplicación y explorar todo lo que La Mesa, Cundinamarca tiene para ofrecer.\n\n¿En qué puedo ayudarte hoy?",
+    "timestamp": "2026-03-30T02:26:44.079Z"
+  },
+  {
+    "id": "1774837616392",
+    "phone": "198345985409090",
+    "sender": "user",
+    "text": "Quiero un asesor",
+    "timestamp": "2026-03-30T02:26:56.392Z"
+  },
+  {
+    "id": "1774837617402",
+    "phone": "198345985409090",
+    "sender": "bot",
+    "text": "👩‍💻 He pausado mis respuestas automáticas. Un humano de nuestro equipo se pondrá en contacto contigo pronto.",
+    "timestamp": "2026-03-30T02:26:57.402Z"
   }
 ]
